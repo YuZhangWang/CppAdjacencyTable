@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/59AdjacencyTable` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppAdjacencyTable`](https://github.com/YuZhangWang/CppAdjacencyTable) |
-| 配套博客 | [Adjacency Table](https://yuzhang.wang/project-cpp-adjacency-table/) |
+| 配套博客 | [Adjacency Table](https://yuzhang.wang/171-cpp-adjacency-table/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Adjacency Table](https://yuzhang.wang/project-cpp-adjacency-table/)
+- 博客文章：[Adjacency Table](https://yuzhang.wang/171-cpp-adjacency-table/)
 - GitHub 仓库：[CppAdjacencyTable](https://github.com/YuZhangWang/CppAdjacencyTable)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
